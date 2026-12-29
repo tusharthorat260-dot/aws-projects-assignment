@@ -584,7 +584,7 @@ The practical demonstrates how to define an appropriate partition key, insert st
 
 ## 🏗️ 3. AWS Architecture Diagram
 
-
+<img width="1536" height="1024" alt="WhatsApp Image 2026-12-29 at 4 27 00 PM" src="https://github.com/user-attachments/assets/f4fffa47-82ed-4ace-81f8-fba160419662" />
 
 **Figure 1: AWS DynamoDB Student Management Architecture**
 
