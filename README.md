@@ -1,6 +1,6 @@
 # ASSIGNMENT NUMBER - 01
 
-# ☁️ AWS LAMBDA WEBSITE HOSTING
+# ☁️ PORTFOLIO HOSTING WEBSITE USING AWS S3 AND LAMBDA
 
 ### 🚀 Serverless Website Hosting using Amazon S3 + AWS Lambda Function URL
 
@@ -238,12 +238,11 @@ Configure the Lambda code to:
 
 <div align="center">
 
-<img width="1920" height="1020" alt="2026-12-27" src="https://github.com/user-attachments/assets/92a557cd-bffc-4946-97f8-c4f78e722560" />
+<img width="1078" height="550" alt="WhatsApp Image 2026-12-29 at 5 11 27 PM" src="https://github.com/user-attachments/assets/d1609de8-cdc9-4fdc-bdef-fc5151b54e64" />
 
 
-### ✅ Successfully Displayed — Welcome to AWS Lambda
+### ✅ Successfully Displayed — MY PROTFILIO WEBSITES SUCCESSFULLY DEPLOY
 
-**My First Lambda Practical.**
 
 </div>
 
