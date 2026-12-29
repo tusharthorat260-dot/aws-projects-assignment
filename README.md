@@ -344,7 +344,7 @@ This practical demonstrates a basic serverless website delivery workflow **witho
 
 # ASSIGNMENT NUMBER - 02
 
-## 🚀 Linux Web Server Deployment on AWS EC2
+# 🚀 Linux Web Server Deployment on AWS EC2
 
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-EC2-orange?logo=amazonaws&logoColor=white" />
@@ -482,7 +482,7 @@ Replace `YOUR_PUBLIC_IP` with your actual EC2 public IPv4 address.
  <img width="1917" height="1078" alt="Screenshot 2026-12-27 211300" src="https://github.com/user-attachments/assets/ff43e6c9-ce16-439c-84dd-3b8d5bc44b49" />
 
 
-### 4. Website Output
+## 4. Website Output
 
  <img width="1917" height="1078" alt="Screenshot 2026-12-27 211514" src="https://github.com/user-attachments/assets/b55f7d29-5b8d-48ec-8ace-6457fff14dba" />
 
@@ -523,6 +523,8 @@ Replace `YOUR_PUBLIC_IP` with your actual EC2 public IPv4 address.
 - Release unused Elastic IP addresses.
 - Review other billable AWS resources.
 
+
+
 ## ✅ Conclusion
 
 Successfully deployed a Linux web server on Amazon EC2, configured Security Group rules, installed Apache Web Server, and verified website availability through a browser.
@@ -534,7 +536,7 @@ Successfully deployed a Linux web server on Amazon EC2, configured Security Grou
 
 # ☁️ AWS DYNAMODB STUDENT MANAGEMENT SYSTEM
 
-### 🚀 Student Records Management using Amazon DynamoDB
+## 🚀 Student Records Management using Amazon DynamoDB
 
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws&logoColor=white" />
