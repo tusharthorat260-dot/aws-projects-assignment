@@ -586,32 +586,7 @@ The practical demonstrates how to define an appropriate partition key, insert st
 
 <div align="center">
 
-```text
-       👨‍💻 USER / ADMIN
-              |
-              | AWS Management Console
-              |
-              ▼
-       ☁️ AMAZON DYNAMODB
-              |
-       📋 STUDENTS TABLE
-              |
-        🔑 student_id
-        (Partition Key)
-              |
-      ┌───────┼────────┐
-      |       |        |
-      ▼       ▼        ▼
-    INSERT  RETRIEVE  UPDATE
-      |       |        |
-      └───────┼────────┘
-              |
-              ▼
-          🗑️ DELETE
-              |
-              ▼
-       ✅ RECORD MANAGEMENT
-```
+
 
 **Figure 1: AWS DynamoDB Student Management Architecture**
 
@@ -937,4 +912,66 @@ This practical demonstrates basic NoSQL database management and hands-on experie
 
 ---
 
+---
 
+<div align="center">
+
+# ⭐ AWS CLOUD COMPUTING PRACTICAL PORTFOLIO
+
+### 🚀 Hands-on AWS Projects | Cloud Computing | Linux | Database Management
+
+**👨‍💻 Author: Tushar Thorat**
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-Administration-black?logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/EC2-Compute-orange?logo=amazonec2&logoColor=white" />
+  <img src="https://img.shields.io/badge/S3-Storage-green?logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lambda-Serverless-orange?logo=awslambda&logoColor=white" />
+  <img src="https://img.shields.io/badge/DynamoDB-NoSQL-blue?logo=amazondynamodb&logoColor=white" />
+</p>
+
+---
+
+### 📂 Completed AWS Practical Assignments
+
+| No. | Project | Technologies |
+|---|---|---|
+| 01 | Serverless Website Hosting | S3, Lambda, IAM |
+| 02 | Linux Web Server Deployment | EC2, Linux, Apache, Security Groups |
+| 03 | Student Management System | DynamoDB, NoSQL, CRUD Operations |
+
+---
+
+### 💼 Technical Skills
+
+- Amazon Web Services (AWS)
+- Amazon EC2 Instance Management
+- Amazon S3 Bucket Management
+- AWS Lambda & Function URLs
+- Amazon DynamoDB & CRUD Operations
+- IAM Roles and Permissions
+- Linux Server Administration
+- Apache Web Server
+- Networking & Security Groups
+- Cloud Computing Fundamentals
+
+---
+
+### 🎯 Career Objective
+
+Aspiring AWS Cloud / IT Support Professional seeking an opportunity to apply practical knowledge of AWS services, Linux administration, cloud infrastructure, and troubleshooting while continuously developing technical skills.
+
+---
+
+### 🔗 Connect With Me
+
+**GitHub:**  
+
+---
+
+*Learning • Building • Practicing • Growing in Cloud Computing*
+
+**Thank You!**
+
+</div>
