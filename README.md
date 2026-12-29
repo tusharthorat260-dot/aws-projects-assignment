@@ -584,8 +584,6 @@ The practical demonstrates how to define an appropriate partition key, insert st
 
 ## 🏗️ 3. AWS Architecture Diagram
 
-<div align="center">
-
 
 
 **Figure 1: AWS DynamoDB Student Management Architecture**
@@ -600,41 +598,76 @@ The practical demonstrates how to define an appropriate partition key, insert st
 <tr>
 <td align="center" bgcolor="#dbeafe">
 
-👨‍💻 <b>USER / ADMIN</b>
+👨‍💻 **USER / ADMIN**
 
 </td>
 </tr>
-<tr><td align="center">⬇️ AWS Console</td></tr>
+<tr><td align="center">⬇️</td></tr>
 <tr>
 <td align="center" bgcolor="#ede9fe">
 
-☁️ <b>AMAZON DYNAMODB</b>
+🖥️ **AWS MANAGEMENT CONSOLE**
 
 </td>
 </tr>
-<tr><td align="center">⬇️ Select Table</td></tr>
+<tr><td align="center">⬇️</td></tr>
 <tr>
 <td align="center" bgcolor="#ffedd5">
 
-📋 <b>STUDENTS TABLE</b><br/>
+☁️ **AMAZON DYNAMODB**
+
+</td>
+</tr>
+<tr><td align="center">⬇️</td></tr>
+<tr>
+<td align="center" bgcolor="#dcfce7">
+
+📋 **CREATE STUDENTS TABLE**<br/>
 Partition Key: student_id
 
 </td>
 </tr>
-<tr><td align="center">⬇️ Perform Operations</td></tr>
-<tr>
-<td align="center" bgcolor="#dcfce7">
-
-➕ INSERT | 🔍 RETRIEVE<br/>
-✏️ UPDATE | 🗑️ DELETE
-
-</td>
-</tr>
-<tr><td align="center">⬇️ Database Changes</td></tr>
+<tr><td align="center">⬇️</td></tr>
 <tr>
 <td align="center" bgcolor="#dbeafe">
 
-✅ <b>STUDENT RECORDS MANAGED</b>
+➕ **INSERT STUDENT RECORDS**<br/>
+PutItem
+
+</td>
+</tr>
+<tr><td align="center">⬇️</td></tr>
+<tr>
+<td align="center" bgcolor="#fef3c7">
+
+🔍 **RETRIEVE STUDENT RECORDS**<br/>
+GetItem / Query / Scan
+
+</td>
+</tr>
+<tr><td align="center">⬇️</td></tr>
+<tr>
+<td align="center" bgcolor="#fce7f3">
+
+✏️ **UPDATE STUDENT DETAILS**<br/>
+UpdateItem
+
+</td>
+</tr>
+<tr><td align="center">⬇️</td></tr>
+<tr>
+<td align="center" bgcolor="#fee2e2">
+
+🗑️ **DELETE STUDENT RECORD**<br/>
+DeleteItem
+
+</td>
+</tr>
+<tr><td align="center">⬇️</td></tr>
+<tr>
+<td align="center" bgcolor="#dcfce7">
+
+✅ **VERIFY DATABASE CHANGES**
 
 </td>
 </tr>
