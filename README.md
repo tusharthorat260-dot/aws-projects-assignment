@@ -144,8 +144,7 @@ Provides S3 read permissions to Lambda and basic permissions for CloudWatch logg
 
 <div align="center">
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-27 124857" src="https://github.com/user-attachments/assets/24f491a2-ab76-4ab2-af48-0547c285ad04" />
-
+<img width="1917" height="1078" alt="Screenshot 2026-12-27 125004" src="https://github.com/user-attachments/assets/2fe7adb5-f1ff-47be-8c00-5544c97127c6" />
 
 **Figure 2: Amazon S3 Bucket with index.html File**
 
