@@ -202,8 +202,7 @@ Configure the Lambda code to:
 4. Set the response header to `Content-Type: text/html`.
 5. Save and deploy the function code.
 
-<img width="1080" height="616" alt="WhatsApp Image 2026-12-30 at 8 02 45 AM" src="https://github.com/user-attachments/assets/3acb5550-31d6-4afd-9070-93210b7891b7" />
-
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-30 at 8 05 50 AM" src="https://github.com/user-attachments/assets/76e60f38-cbc0-4f56-a862-ec6a27b29c60" />
 
 <div align="center">
   
