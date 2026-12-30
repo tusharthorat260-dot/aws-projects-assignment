@@ -202,10 +202,14 @@ Configure the Lambda code to:
 4. Set the response header to `Content-Type: text/html`.
 5. Save and deploy the function code.
 
-> The function runtime and source code must match the implementation used in your practical.
+<img width="1080" height="616" alt="WhatsApp Image 2026-12-30 at 8 02 45 AM" src="https://github.com/user-attachments/assets/3acb5550-31d6-4afd-9070-93210b7891b7" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-27 125004" src="https://github.com/user-attachments/assets/2fe7adb5-f1ff-47be-8c00-5544c97127c6" />
 
+<div align="center">
+  
+**Figure 4: Lambda Function Code Configuration**
+
+</div>
 
 ### Step 5: Configure Lambda Function URL
 
